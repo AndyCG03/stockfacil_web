@@ -1,4 +1,10 @@
-# StockFácil Web
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AndyCG03/andy_clemente_portfolio/main/public/projects/card-stockfacil.webp" alt="StockFácil Web" width="100%">
+</p>
+
+<h1 align="center">StockFácil Web</h1>
+
+<p align="center">Sitio de promoción y panel de claves de acceso de la app StockFácil</p>
 
 Sitio de promoción de la app StockFácil, con un panel de administración
 para generar y gestionar claves de acceso que se entregan manualmente.
@@ -94,3 +100,10 @@ stockfacil-web/
 - Servir el sitio detrás de HTTPS (por ejemplo, con un proxy como Nginx o directamente en un hosting que provea TLS). Las cookies de sesión no tienen `secure: true` activado por defecto porque eso requiere HTTPS; si vas a exponer el sitio en internet, activarlo en `server.js`.
 - Considerar agregar rate-limiting al login de administración (por ejemplo con `express-rate-limit`) para evitar intentos de fuerza bruta contra la contraseña.
 - Hacer backup periódico de `db/stockfacil.db` (contiene el historial completo de claves generadas).
+
+---
+
+<p align="center">
+  <sub>Desarrollado por <a href="https://andyclemente.com"><b>Andy Clemente Gago</b></a><br>
+  <a href="https://andyclemente.com">andyclemente.com</a> · <a href="https://github.com/AndyCG03">GitHub</a> · <a href="https://www.linkedin.com/in/andy-clemente-gago/">LinkedIn</a></sub>
+</p>
